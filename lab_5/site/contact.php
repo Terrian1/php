@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 	$body = trim(strip_tags($_POST['body'] ?? ''));
 
 	if ($subject !== '' && $body !== '') {
-		$myEmail = 'kseniazaiats@gmail.com'; 
+		$myEmail = 'cipherergd@gmail.com'; 
 		$fromEmail = 'admin@center.ogu';
 
 		$subject = htmlspecialchars($subject, ENT_QUOTES, 'UTF-8');

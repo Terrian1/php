@@ -1,6 +1,6 @@
 <?php
 	$now = time();
-	$birthday = mktime(0, 0, 0, 12, 15, 2006);
+	$birthday = mktime(0, 0, 0, 3, 10, 2004);
 	$hour = getdate($now)['hours'];
 ?>
 <!DOCTYPE html>

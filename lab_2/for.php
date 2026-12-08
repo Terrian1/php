@@ -9,10 +9,8 @@
 <body>
     <h1>Цикл for</h1>
     <?php
-    for ($i = 1; $i <= 50; $i++) {
-        if ($i % 2 !== 0) {
-            echo $i . "<br>\n";
-        }
+    for ($i = 1; $i <= 50; $i+=2) {
+        echo $i . "<br>\n";
     }
     ?>
 </body>

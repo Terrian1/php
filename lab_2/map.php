@@ -1,4 +1,11 @@
 <?php
+declare(strict_types=1);
+/**
+ * Функция, применяющая коллбэк к каждому элементу массива.
+ *
+ * @param array    	$array  	Исходный массив.
+ * @param callable 	$callback  	Функция, применяемая к значениям.
+ */
 function map(array $array, callable $callback): array
 {
     $result = [];

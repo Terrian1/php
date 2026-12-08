@@ -1,6 +1,11 @@
 <?php
 declare(strict_types=1);
-
+/**
+ * Предварительно форматирует вывод констант в соответствии с типом и значением.
+ *
+ * @param mixed  	$value	Принимаемое значение.
+ * @return string 	Строка для вывода.
+ */
 function formatConstantValue(mixed $value): string
 {
 	if (is_array($value)) {

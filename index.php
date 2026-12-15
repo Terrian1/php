@@ -52,15 +52,15 @@
             <li><a href="lab_6/cookie.php">cookie.php</a></li>
             <li><a href="lab_6/session/page1.php">Session</a></li>
         </ul>
-        <!-- <h2>Лабораторная работа 7</h2>
+        <h2>Лабораторная работа 7</h2>
         <ul>
             <li><a href="lab_7/task1/users.php">1</a></li>
             <li><a href="lab_7/task2/users.php">2</a></li>
             <li><a href="lab_7/task3/users.php">3</a></li>
             <li><a href="lab_7/task4/users.php">4</a></li>
             <li><a href="lab_7/task5/users.php">5</a></li>
-            <li><a href="lab_7/task6/diagram.png">6</a></li>
+            <!-- <li><a href="lab_7/task6/diagram.png">6</a></li> -->
         </ul>
-        <h2>Лабораторная работа 8</h2> -->
+        <h2>Лабораторная работа 8</h2>
     </body>
 </html>

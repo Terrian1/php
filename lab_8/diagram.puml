@@ -1,0 +1,16 @@
+@startuml "Диаграмма базы данных"
+
+hide circle
+skinparam linetype ortho
+
+package "terrian_login_db" {
+  entity "msgs" as msgs {
+    * **id** : SERIAL <<PK>>
+    --
+    * **name** : VARCHAR(100)
+    * **email** : VARCHAR(100)
+    * **msg** : TEXT
+  }
+}
+
+@enduml

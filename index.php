@@ -59,8 +59,8 @@
             <li><a href="lab_7/task3/users.php">3</a></li>
             <li><a href="lab_7/task4/users.php">4</a></li>
             <li><a href="lab_7/task5/users.php">5</a></li>
-            <!-- <li><a href="lab_7/task6/diagram.png">6</a></li> -->
         </ul>
         <h2>Лабораторная работа 8</h2>
+            <li><a href="lab_8/gbook.php">Гостевая книга</a></li>
     </body>
 </html>
